@@ -10,7 +10,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Specifies a password for the private key:_
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`syncrypt.exe -p "passphrase"`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`syncrypt.exe -k -p "passphrase"`
 
 **-k, --key-path**
 
